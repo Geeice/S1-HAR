@@ -1,0 +1,9 @@
+data/
+*.npz
+*.pt
+*.pth
+__pycache__/
+.venv/
+*.png
+*.svg
+
